@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techno Chile</title>
+    <!--Style-->
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <!--Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  </head>
+</head>
+<body>
+    <header class="container-fluid sticky-top bg-tch-header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container d-flex justify-content-between">
+                <a class="navbar-brand" href="/index.html">
+                    <img src="/assets/logo/logo_technoChile.png" alt="Logo Techno Chile">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="/index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link active" href="#">Productos</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="carrito">
+                    <button type="button" id="" class="link-tch"><i class="bi bi-person"></i></button>
+                    <button type="button" id="show-cart" class="link-tch">
+                        <i class="bi bi-bag"></i>
+                        <span id="cart-count" class="position-absolute top-1 start-150 translate-middle badge rounded-pill bg-success">
+                            <span class="visually-hidden">Productos en el carrito</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Tienda-->
+        <section id="shop-section" class="container my-5">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card text-center product" data-id="1" data-name="JBL_Quantum_TWS" data-price="159.990">
+                        <img src="/assets/images/productos/1.JBL_Quantum TWS_Product Image_Hero.jpg" class="card-img-top" alt="JBL Quantum TWS">
+                        <div class="card-body">
+                            <h5 class="card-title">JBL Quantum TWS</h5>
+                            <p class="card-text">Auriculares True Wireless para gaming con cancelación de ruido.</p>
+                        </div>
+                        <h6>$159.990</h6>
+                        <div class="card-body">
+                            <button type="button" id="btn-tch" class="btn add-btn"><i class="bi bi-bag-plus"></i> Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center product" data-id="2" data-name="JBL_QUANTUM_DUO" data-price="249.990">
+                    <img src="/assets/images/productos/JBL_QUANTUM_DUO_HERO_V2_011_Main_x2.jpg" class="card-img-top" alt="JBL QUANTUM DUO">
+                    <div class="card-body">
+                        <h5 class="card-title">JBL QUANTUM DUO</h5>
+                        <p class="card-text">Altavoces para Gaming en PC.</p>
+                    </div>
+                    <h6>$249.990</h6>
+                    <div class="card-body">
+                        <button type="button" id="btn-tch" class="btn add-btn"><i class="bi bi-bag-plus"></i> Comprar</button>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center product" data-id="3" data-name="JBL_QUANTUM_610" data-price="189.990">
+                    <img src="/assets/images/productos/JBL_QUANTUM_610_Product Image_Hero_CES.jpg" class="card-img-top" alt="JBL QUANTUM 610">
+                    <div class="card-body">
+                        <h5 class="card-title">JBL QUANTUM 610</h5>
+                        <p class="card-text">Auriculares integrales para gaming sin cables.</p>
+                    </div>
+                    <h6>$189.990</h6>
+                    <div class="card-body">
+                        <button type="button" id="btn-tch" class="btn add-btn"><i class="bi bi-bag-plus"></i> Comprar</button>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center product" data-id="4" data-name="JBL_QUANTUM_STREAM" data-price="99.990">
+                    <img src="/assets/images/productos/1.JBL_QUANTUM_STREAM_Product Image_Front_Teal.jpg" class="card-img-top" alt="JBL QUANTUM STREAM">
+                    <div class="card-body">
+                        <h5 class="card-title">JBL QUANTUM STREAM</h5>
+                        <p class="card-text">Micrófono USB premium doble para streaming, grabación y juegos.</p>
+                    </div>
+                    <h6>$99.990</h6>
+                    <div class="card-body">
+                        <button type="button" id="btn-tch" class="btn add-btn"><i class="bi bi-bag-plus"></i> Comprar</button>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card text-center product" data-id="5" data-name="JBL_Quantum_350_Wireless" data-price="129.990">
+                    <img src="/assets/images/productos/1.JBL_Quantum 350 Wireless_Product Image_Hero.jpg" class="card-img-top" alt="JBL Quantum 350 Wireless">
+                    <div class="card-body">
+                        <h5 class="card-title">JBL Quantum 350 Wireless</h5>
+                        <p class="card-text">Auriculares inalámbricos para gaming en PC con micrófono de asta desmontable.</p>
+                                </div>
+                    <h6>$129.990</h6>
+                    <div class="card-body">
+                        <button type="button" id="btn-tch" class="btn add-btn"><i class="bi bi-bag-plus"></i> Comprar</button>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card text-center product" data-id="6" data-name="JBL_Quantum_Stream_Talk" data-price="59.990">
+                    <img src="/assets/images/productos/01.JBL_Quantum Stream Talk_Product Image_Hero.jpg" class="card-img-top" alt="JBL Quantum Stream Talk">
+                    <div class="card-body">
+                        <h5 class="card-title">JBL Quantum Stream Talk</h5>
+                        <p class="card-text">Micrófono USB para streaming.</p>
+                    </div>
+                    <h6>$59.990</h6>
+                    <div class="card-body">
+                        <button type="button" id="btn-tch" class="btn add-btn"><i class="bi bi-bag-plus"></i> Comprar</button>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Carrito -->
+        <section class="toast-container position-fixed top-0 end-0 p-3">
+            <div id="cart-section" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="toast-header">
+                    <strong class="me-auto"><i class="bi bi-bag-dash"></i> Carrito</strong>
+                    <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+                <div class="toast-body">
+                    <ul id="cart-items"></ul>
+                    <p class="total">Total: $<span id="total-price">0</span></p>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container-fluid bg-tch-footer pt-3 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col"></div>
+                <div class="col-2 d-flex justify-content-between">
+                    <a class="icon-link icon-link-hover link-tch" href="#">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a class="icon-link icon-link-hover link-tch" href="#">
+                        <i class="bi bi-tiktok"></i>
+                    </a>
+                    <a class="icon-link icon-link-hover link-tch" href="#">
+                        <i class="bi bi-envelope"></i>
+                    </a>
+                </div>
+                <div class="col"></div>
+            </div>
+            <div class="row text-center mt-4">
+                <p class="text-tch-light text-tch-small">© 2025 TechnoChile. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--Script-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
